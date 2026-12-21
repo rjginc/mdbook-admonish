@@ -19,7 +19,7 @@ Issues and pull requests are disabled here on purpose; development conversation 
 | `rjg-main` | Default branch: the pinned commit plus RJG-local files such as this one. |
 
 Tags under `rjg/*` are protected and immutable.
-When the acceptance checks pass (see the evaluation plan in the `architecture` repository, `mdbook-admonish-evaluation.md`), the validated commit receives a second tag, `rjg/validated-<shortsha>` — existing tags are never moved or renamed.
+When the acceptance checks pass (defined in the `architecture` repository's ADR 0001, *Mirror mdbook-admonish under RJGINC*), the validated commit receives a second tag, `rjg/validated-<shortsha>` — existing tags are never moved or renamed.
 Any subsequent candidate follows the same pattern: fetch, tag as `rjg/eval-<shortsha>`, validate, then tag as `rjg/validated-<shortsha>`.
 
 ## Supported versions
